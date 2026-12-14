@@ -56,17 +56,17 @@ const projects: Project[] = [
     accent: "#FFE1C6",
   },
   {
-    id: 3,
-    name: "Ryaw Travel",
-    category: "Travel Website",
-    description:
-      "An immersive travel website with interactive destination showcases and a beautiful 3D slider.",
-    tech: ["React", "Tailwind CSS", "3D Slider"],
-    image: "/3.png",
-    url: "https://ryawtravelwebcom.netlify.app",
-    gradient: "from-[#07516C] via-[#138AA8] to-[#9DDDD7]",
-    accent: "#E3FFFF",
-  },
+  id: 3,
+  name: "French Fry Co.",
+  category: "Food & Restaurant Website",
+  description:
+    "A vibrant food brand website featuring creative motion animations, engaging product showcases, bold typography and a fully responsive user experience.",
+  tech: ["Next.js", "Tailwind CSS", "Motion UI"],
+  image: "/77.png",
+  url: "https://french-fry-co-motion.vercel.app/",
+  gradient: "from-[#B91C1C] via-[#F97316] to-[#FACC15]",
+  accent: "#FFF3D6",
+},
   {
     id: 4,
     name: "Sky View Hotel",
@@ -92,17 +92,17 @@ const projects: Project[] = [
     accent: "#D8F4E5",
   },
   {
-    id: 6,
-    name: "LiteKrone",
-    category: "Product Website",
-    description:
-      "A clean business and product showcase with structured content, responsive layouts and engaging visuals.",
-    tech: ["React", "Responsive", "UI Design"],
-    image: "/6.png",
-    url: "https://litekrone.netlify.app",
-    gradient: "from-[#24334A] via-[#4B6D89] to-[#A9C6DA]",
-    accent: "#E7F5FF",
-  },
+  id: 6,
+  name: "Marketing Jugaadin",
+  category: "Digital Marketing Website",
+  description:
+    "A modern digital marketing agency website featuring professional service showcases, engaging visuals, smooth animations and a fully responsive user experience.",
+  tech: ["Next.js", "Tailwind CSS", "Motion UI"],
+  image: "/66.png",
+  url: "https://marketingjugaadin.vercel.app/",
+  gradient: "from-[#0A0A0D] via-[#B77842] to-[#F5C99F]",
+  accent: "#FFF4E8",
+},
 
   // NEW PROJECT 7 - AURA 3D CAFE
   {
