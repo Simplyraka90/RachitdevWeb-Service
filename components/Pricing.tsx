@@ -1170,7 +1170,7 @@ function CustomProjectCTA() {
           </motion.a>
 
           <a
-            href="/#contact"
+            href="#contact"
             className="inline-flex min-h-12 items-center justify-center gap-2 rounded-full border border-white/15 bg-white/5 px-6 py-3.5 text-sm font-semibold text-white transition-colors hover:border-[#F5C99F]/50 hover:bg-white/10 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#F5C99F]"
           >
             Send an Inquiry
